@@ -4,10 +4,10 @@
 I am a CSE student at IIIT-Bangalore. I am an avid learner who is always interested to try out new technologies.  
   
 
-- 🎓 I am currently in my third year of college.  
+- 🎓 I am currently in my pre-final of college.  
   
 
-- 💻 I’m interested in software development, web development and AI/ML.  
+- 💻 I’m interested in software development, web/app development and AI/ML.  
   
 
 - 🕸 My Website: https://vidhish-trivedi.github.io/Portfolio-Website/
@@ -16,7 +16,7 @@ I am a CSE student at IIIT-Bangalore. I am an avid learner who is always interes
 - ⚡ Fun fact: I use tabs over spaces  
   
  
-- 💻 I am currently learning Go and exploring Flutter.
+<!-- - 💻 I am currently learning Go and exploring Flutter. -->
 
 <br/>  
 
@@ -24,12 +24,11 @@ I am a CSE student at IIIT-Bangalore. I am an avid learner who is always interes
 
 - Developer, Former Core Member [Zense](https://zense.co.in/)  
 
-- Tech Lead, Web Development, [GDSC-IIITB](https://gdsc.community.dev/international-institute-of-information-technology-iiit-bangalore/)  
+- Former Tech Lead (Web Development), Former Design Lead [GDSC-IIITB](https://gdsc.community.dev/international-institute-of-information-technology-iiit-bangalore/)  
 
-- Ex-Member, [ComputX](https://stunning-hamster-ccbf28.netlify.app/)  
+<!-- - Ex-Member, [ComputX](https://stunning-hamster-ccbf28.netlify.app/)  -->
 
-- Core Member, Design/Decor team, [TEDx-IIITB](https://www.tedxiiitbangalore.in/)  
-
+- Core Member, Design/Decor team, [TEDx-IIITB](https://www.tedxiiitbangalore.in/) (Now Confluence)  
 
 <br/>  
 
@@ -57,7 +56,7 @@ I am a CSE student at IIIT-Bangalore. I am an avid learner who is always interes
 <a href="https://docs.spring.io/spring-framework/docs/3.0.x/reference/expressions.html#:~:text=The%20Spring%20Expression%20Language%20(SpEL,and%20basic%20string%20templating%20functionality." target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/springio-icon.svg" alt="Spring" height="50" /></a>  
 <a href="https://go.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="50" /></a>  
 <a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<!-- <a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>   -->
+<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>
 <!-- <a href="https://laravel.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/laravel-plain-wordmark.svg" alt="Laravel" height="50" /></a>   -->
 <a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
 <a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
@@ -78,7 +77,7 @@ I am a CSE student at IIIT-Bangalore. I am an avid learner who is always interes
 <a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
 <a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
 <!-- <a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  -->
-<!-- <a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a> -->
+<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>
 </div>
 
 </td></tr></table>  
