@@ -14,8 +14,6 @@ I am a Software Development Engineer at Meesho and an alumnus of IIIT-Bangalore 
 - **Software Development Engineer - I** @ [Meesho](https://www.meesho.com/) *(Jun 2026 – Present)*  
   - Took complete, end-to-end ownership of establishing the staging environment for the Data Platform team (ETL & batch pipelines) spanning 6+ services and 3+ flows.  
   - Devised agentic workflows to use with Claude and Codex for Data Platform maintainability and observability.  
-
-- **Software Engineering Intern** @ [Meesho](https://www.meesho.com/) *(Jan 2026 – Jun 2026)*  
   - Automated SLA breach impact identification, monitoring, and reporting via Spark jobs for 500+ tables.  
   - Instrumented a lineage-aware mechanism to prevent stale data propagation downstream, boosting data freshness by 25%.  
 
