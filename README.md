@@ -4,7 +4,7 @@ I am a Software Development Engineer at Meesho and an alumnus of IIIT-Bangalore 
 
 - 🎓 Graduated with an iMTech in Computer Science & Engineering from IIIT-Bangalore (CGPA: 3.84/4.00).  
 - 💻 Currently working on data platforms, ETL pipelines, and agentic workflows at Meesho.  
-- 🕸 My Website: https://vidhish-trivedi.github.io/Portfolio-Website/  
+- 🕸 My Website: https://vidhish-trivedi.github.io/  
 - ⚡ Fun fact: I use tabs over spaces  
 
 <br/>  
