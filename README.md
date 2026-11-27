@@ -1,109 +1,100 @@
-# Hi, I'm Vidhish  
+# Vidhish Trivedi
 
-I am a Software Development Engineer at Meesho and an alumnus of IIIT-Bangalore with an Integrated M.Tech in CSE. I am passionate about software engineering, data platforms, backend systems, and AI/ML.  
+**Software Engineer 1 @ [Meesho](https://www.meesho.com/)** · Bengaluru, India
 
-- 🎓 Graduated with an iMTech in Computer Science & Engineering from IIIT-Bangalore (CGPA: 3.84/4.00).  
-- 💻 Currently working on data platforms, ETL pipelines, and agentic workflows at Meesho.  
-- 🕸 My Website: https://vidhish-trivedi.github.io/  
-- ⚡ Fun fact: I use tabs over spaces  
+Backend and data platform engineer—production systems (Kafka, Spark, Spring) and applied **Artificial Intelligence and Machine Learning (AI & ML)** (RAG, agentic workflows) when they improve outcomes.
 
-<br/>  
+**[Portfolio](https://vidhish-trivedi.github.io/)** · **[Resume](https://vidhish-trivedi.github.io/resume/Vidhish_Trivedi_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/vidhish-trivedi/)** · **vidhish163@gmail.com**
 
-## Experience  
+---
 
-- **Software Development Engineer - I** @ [Meesho](https://www.meesho.com/) *(Jun 2026 – Present)*  
-  - Took complete, end-to-end ownership of establishing the staging environment for the Data Platform team (ETL & batch pipelines) spanning 6+ services and 3+ flows.  
-  - Devised agentic workflows to use with Claude and Codex for Data Platform maintainability and observability.  
-  - Automated SLA breach impact identification, monitoring, and reporting via Spark jobs for 500+ tables.  
-  - Instrumented a lineage-aware mechanism to prevent stale data propagation downstream, boosting data freshness by 25%.  
+## About
 
-- **Software Engineering Intern** @ [VISA](https://www.visa.com/) *(May 2025 – Jul 2025)*  
-  - Built a Q&A system over 100+ code repositories using Graph RAG (Knowledge Graph RAG), improving context relevance by 40%.  
+B.Tech and M.Tech graduate in Computer Science and Engineering from IIIT Bangalore, with dual specialization in Artificial Intelligence and Machine Learning (AI & ML) and Theory & Systems for Computing and Data.
 
-- **Summer Intern** @ [IIIT-Bangalore](https://www.iiitb.ac.in/) *(May 2024 – Jul 2024)*  
-  - Engineered a Retrieval-Augmented Language Model for IP legal domain Q&A, mitigating hallucinations by 35%.  
+I build reliable backend and data systems—from Spring Boot services and ledger correctness to Kafka streaming pipelines and Spark jobs—and apply RAG and agentic tooling where they improve developer velocity and data quality.
 
-<br/>  
+Teaching assistant for seven courses; comfortable owning problems end-to-end and communicating trade-offs clearly.
 
-## Roles & Leadership  
+---
 
-- **Teaching Assistant** @ IIIT-Bangalore *(Aug 2023 – Jun 2026)*  
-  - TA for Object-Oriented Programming (Java/C++), Linear Algebra, Fundamentals of Programming, Data Visualization, Topics in Computability & Learning, Software Testing, and Data Modeling.  
-- **Developer & Former Core Member** @ [Zense](https://zense.co.in/)  
-- **Former Tech Lead (Web Dev) & Design Lead** @ [GDSC-IIITB](https://gdsc.community.dev/international-institute-of-information-technology-iiit-bangalore/)  
-- **Core Member (Design/Decor)** @ [TEDx-IIITB](https://www.tedxiiitbangalore.in/)  
+## Experience
 
-<br/>  
+### Software Engineer 1 (previously SDE Intern) · Meesho  
+*Jan 2026 – Present*
 
-## Tech Stack  
+- Established production-parity staging for Data Platform ETL and batch pipelines across 6+ services and 3+ flows using Kafka, Kafka Connect, Delta Lake, and Python.
+- Freed 25% of weekly on-call bandwidth through agentic maintainability and observability workflows with Claude and OpenAI Codex.
+- Expanded SLA breach impact visibility across 500+ tables via Spark jobs and automated monitoring on the Data Platform.
+- Improved downstream data freshness and correctness by 80% with lineage-aware controls and org-wide agentic development practices.
 
-<table><tr><td valign="top" width="33%">
+### Software Engineering Intern · VISA  
+*May 2025 – Jul 2025*
 
-### Languages  
-<div align="center">  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-</div>
+- Reduced developer onboarding time by 40% for queries across 100+ code repositories with an LLM-powered Q&A system.
+- Delivered a Knowledge Graph RAG stack using Python, a vector database, and Neo4j.
 
-</td><td valign="top" width="33%">
+### Summer Research Intern · IIIT Bangalore  
+*May 2024 – Jul 2024*
 
-### Frameworks & Platforms  
-<div align="center">  
-<a href="https://spring.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/springio-icon.svg" alt="Spring Boot" height="50" /></a>  
-<a href="https://kafka.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_kafka-icon.svg" alt="Kafka" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express" height="50" /></a>  
-</div>
+- Lowered hallucinations by 35% and improved reasoning accuracy for legal IP Q&A via a RAG pipeline with domain embeddings in Milvus.
 
-</td><td valign="top" width="33%">
+---
 
-### Tools & Databases  
-<div align="center">  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
-<a href="https://neo4j.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/neo4j.png" alt="Neo4J" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /></a>  
-</div>
+## Selected projects
 
-</td></tr></table>  
+| Project | Stack | Link |
+|--------|--------|------|
+| **Banking Ledger** | Java, Spring Boot, MySQL, Docker | [Repo](https://github.com/Vidhish-Trivedi/banking-ledger) |
+| **Streamcart** | Python, Kafka, PostgreSQL, Airflow, Docker | E-commerce streaming ETL; medallion architecture, DLQ, Airflow quality checks |
+| **AcademiaArchive** | Java, Spring Boot, MySQL, Docker, React | [Repo](https://github.com/Vidhish-Trivedi/AcademiaArchive) |
+| **Multi-tenant Scoped API** | Node.js, Express, Redis, PostgreSQL | [Repo](https://github.com/Vidhish-Trivedi/multi-tenant-scoped-API) |
+| **GovRAG** | Python, RAG, LLMs | [Repo](https://github.com/Vidhish-Trivedi/GovRAG) |
+| **ChatterBox** | React, Node.js, Socket.IO, MongoDB | [Repo](https://github.com/Vidhish-Trivedi/ChatterBox-Web) — real-time campus chat used by 50+ IIIT Bangalore students |
 
-<br/>  
+More on the [portfolio projects section](https://vidhish-trivedi.github.io/#projects).
 
-## Featured Projects  
+---
 
-- **Multi-Tenant Resource Manager** *(Node.js, Express, PostgreSQL, Redis, Docker)*  
-  Secure multi-tenant backend API featuring JWT authentication, RBAC, tenant-scoped database queries, audit logging, and Redis-backed rate limiting.  
+## Education
 
-- **ChatterBox** *(ReactJS, JavaScript, Node.js, Socket.io)*  
-  Real-time messaging application actively used by 50+ students at IIIT-Bangalore.  
+**International Institute of Information Technology, Bangalore**  
+Integrated M.Tech in Computer Science and Engineering · *Nov 2021 – Jul 2026* · CGPA **3.84 / 4.00**  
 
-- **AcademiaArchive** *(Java, Spring Boot, MySQL, Docker, ReactJS)*  
-  Library management application with RESTful APIs supporting CRUD operations, book borrowing/returning workflows, and role authentication.  
+Dual specialization in Artificial Intelligence and Machine Learning (AI & ML) and Theory & Systems for Computing and Data (TSCD).
 
-<br/>  
+---
 
-## Achievements  
+## Skills
 
-- 🥈 **Runner Up** – AFourathon 3.0 (Nation-wide Hackathon by AFour Technologies)  
-- 📜 **Dean's Merit List** – IIIT Bangalore (Maintained 3.6+ CGPA out of 4.0)  
+**Languages:** Java, Python, JavaScript, C++, C, HTML, CSS, SQL  
 
-<br/>  
+**Platforms:** Spring Boot, Apache Kafka, Kafka Connect, Apache Spark, Delta Lake, Redis, Node.js, React, Flask, PostgreSQL, Apache Airflow, Docker, Linux, Git, Tableau  
 
-## Connect with me  
+**AI & ML:** RAG, Knowledge Graphs, Generative AI, LLMs, vector DBs (Milvus, Neo4j)  
+
+**Agentic dev:** Claude, OpenAI Codex, GitHub Copilot, Cursor, Claude Code  
+
+---
+
+## Mentorship
+
+**Teaching Assistant**, IIIT Bangalore · *Aug 2023 – Jun 2026*  
+
+OOP (Java & C++), Linear Algebra, Fundamentals of Programming, Data Visualization, Topics in Computability and Learning, Software Testing, Data Modeling.
+
+---
+
+## Writing
+
+Notes on engineering and data systems on the **[blog](https://vidhish-trivedi.github.io/blog)** (Markdown in `content/blog/` on the portfolio repo).
+
+---
 
 <div align="center">
-<a href="https://github.com/vidhish-trivedi" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/vidhish-trivedi-434b15223" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>  
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-vidhish--trivedi.github.io-2b2b2e?style=for-the-badge)](https://vidhish-trivedi.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vidhish-trivedi/)
+[![Email](https://img.shields.io/badge/Email-vidhish163%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vidhish163@gmail.com)
+
 </div>
