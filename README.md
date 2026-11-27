@@ -46,7 +46,7 @@ Teaching assistant for seven courses; comfortable owning problems end-to-end and
 | Project | Stack | Link |
 |--------|--------|------|
 | **Banking Ledger** | Java, Spring Boot, MySQL, Docker | [Repo](https://github.com/Vidhish-Trivedi/banking-ledger) |
-| **Streamcart** | Python, Kafka, PostgreSQL, Airflow, Docker | E-commerce streaming ETL; medallion architecture, DLQ, Airflow quality checks |
+| **Streamcart** | Python, Kafka, PostgreSQL, Airflow, Docker | [Repo](https://github.com/Vidhish-Trivedi/streamcart) |
 | **AcademiaArchive** | Java, Spring Boot, MySQL, Docker, React | [Repo](https://github.com/Vidhish-Trivedi/AcademiaArchive) |
 | **Multi-tenant Scoped API** | Node.js, Express, Redis, PostgreSQL | [Repo](https://github.com/Vidhish-Trivedi/multi-tenant-scoped-API) |
 | **GovRAG** | Python, RAG, LLMs | [Repo](https://github.com/Vidhish-Trivedi/GovRAG) |
