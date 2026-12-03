@@ -2,7 +2,7 @@
 
 **Software Engineer 1 @ [Meesho](https://www.meesho.com/)** · Bengaluru, India
 
-Backend and data platform engineer—production systems (Kafka, Spark, Spring) and applied **Artificial Intelligence and Machine Learning (AI & ML)** (RAG, agentic workflows) when they improve outcomes.
+Backend and data platform engineer—production systems (Kafka, Spark, Spring) and applied **Artificial Intelligence and Machine Learning (AI & ML)** (RAG, agentic workflows). Peer-reviewed **IC3K 2025** publication on context-driven legal RAG (**JURISMIND**).
 
 **[Portfolio](https://vidhish-trivedi.github.io/)** · **[Resume](https://vidhish-trivedi.github.io/resume/Vidhish_Trivedi_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/vidhish-trivedi/)** · **vidhish163@gmail.com**
 
@@ -53,6 +53,17 @@ Teaching assistant for seven courses; comfortable owning problems end-to-end and
 | **ChatterBox** | React, Node.js, Socket.IO, MongoDB | [Repo](https://github.com/Vidhish-Trivedi/ChatterBox-Web) — real-time campus chat used by 50+ IIIT Bangalore students |
 
 More on the [portfolio projects section](https://vidhish-trivedi.github.io/#projects).
+
+---
+
+## Research & publications
+
+**[JURISMIND: Context-Driven Retrieval for Accurate and Relevant Legal Question-Answering in Patent Filings](https://www.scitepress.org/PublishedPapers/2025/137166/)**  
+*Pandey Shourya Prasad, **Vidhish Trivedi**, Madhav Rao, Srijoni Sen* — **IC3K 2025** (KDIR, Vol. 1), pp. 323–329, SciTePress  
+
+Context-driven RAG for legal patent QA; improves factual alignment and BERTScore versus a pretrained LLaMA baseline. Presented Oct 2025 (poster **KDIR25-RP-93**).
+
+**[DOI](https://doi.org/10.5220/0013716600004000)** · **[PDF](https://www.scitepress.org/Papers/2025/137166/137166.pdf)** · [Portfolio research section](https://vidhish-trivedi.github.io/#research)
 
 ---
 
